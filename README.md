@@ -146,8 +146,7 @@ Software Quality Assurance Intern
 
 ## ⭐ Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/your-linkedin
-- GitHub: https://github.com/yourusername
+- LinkedIn: https://www.linkedin.com/in/khurramshehzad0045/
 
 ---
 
